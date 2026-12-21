@@ -1,0 +1,6 @@
+package com.example.cadastro_pet.model;
+
+public enum Genero {
+    MACHO,
+    FEMEA
+}
